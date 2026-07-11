@@ -1,0 +1,3 @@
+{
+  "extends": "@browserbase-router/config/tsconfig.base.json"
+}
