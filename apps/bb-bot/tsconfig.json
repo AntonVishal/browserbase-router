@@ -1,13 +1,17 @@
 {
-  "compilerOptions": {
-    "target": "ES2022",
-    "module": "esnext",
-    "moduleResolution": "bundler",
-    "types": ["node"],
-    "strict": true,
-    "esModuleInterop": true,
-    "skipLibCheck": true,
-    "noEmit": true
-  },
-  "include": ["agent/**/*.ts", "evals/**/*.ts", ".eve/**/*.d.ts"]
+	"extends": "@browserbase-router/config/tsconfig.base.json",
+	"compilerOptions": {
+		"target": "ES2022",
+		"allowImportingTsExtensions": true,
+		"types": ["node", "bun"],
+		"noEmit": true
+	},
+	"include": [
+		"env.ts",
+		"agent/**/*.ts",
+		"lib/**/*.ts",
+		"test/**/*.ts",
+		"evals/**/*.ts",
+		".eve/**/*.d.ts"
+	]
 }

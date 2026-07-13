@@ -1,0 +1,20 @@
+_metadata:
+  major_version: 1
+  minor_version: 1
+display_information:
+  name: Browserbase Router
+  description: Routes Slack tasks through Browserbase Search, Fetch, and Agent Runs
+  background_color: "#000000"
+features:
+  bot_user:
+    display_name: bb
+    always_online: true
+oauth_config:
+  scopes:
+    bot: [app_mentions:read, chat:write, channels:read, groups:read, users:read]
+settings:
+  event_subscriptions:
+    request_url: https://browserbase-slackbot.vercel.app/eve/v1/slack
+    bot_events: [app_mention]
+  socket_mode_enabled: false
+  token_rotation_enabled: false
