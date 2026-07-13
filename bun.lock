@@ -631,8 +631,6 @@
 
     "@types/ws/@types/node": ["@types/node@26.1.1", "", { "dependencies": { "undici-types": "~8.3.0" } }, "sha512-nxAkRSVkN1Y0JC1W8ky/fTfkGsMmcrRsbx+3XoZE+rMOX71kLYTV7fLXpqud1GpbpP5TuffXFqfX7fH2GgZREw=="],
 
-    "bb-bot/browserbase-router": ["browserbase-router@0.1.0", "", { "dependencies": { "zod": "^4.4.3" }, "peerDependencies": { "@browserbasehq/sdk": "^2.15.0", "ai": "^7.0.0" } }, "sha512-izUb8qnqWKD5/v6KytDOf/0aMm6QKWjg6/p9lowQkO15ocJ6S0i7/qCLmIcGAJtWKVC6Pa0deQQON3zO3dTfNw=="],
-
     "bun-types/@types/node": ["@types/node@26.1.1", "", { "dependencies": { "undici-types": "~8.3.0" } }, "sha512-nxAkRSVkN1Y0JC1W8ky/fTfkGsMmcrRsbx+3XoZE+rMOX71kLYTV7fLXpqud1GpbpP5TuffXFqfX7fH2GgZREw=="],
 
     "p-queue/eventemitter3": ["eventemitter3@4.0.7", "", {}, "sha512-8guHBZCwKnFhYdHr2ysuRWErTwhoN2X8XELRlrRwpmfeY2jjuUN4taQMsULKUVo1K4DvZl+0pgfyoysHxvmvEw=="],
