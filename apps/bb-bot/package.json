@@ -12,13 +12,13 @@
 		"test": "bun test"
 	},
 	"dependencies": {
-		"@t3-oss/env-core": "^0.13.11",
 		"@browserbasehq/sdk": "^2.15.0",
 		"@chat-adapter/slack": "^4.33.0",
 		"@chat-adapter/state-redis": "^4.33.0",
+		"@t3-oss/env-core": "^0.13.11",
+		"ai": "^7.0.22",
 		"browserbase-router": "^0.1.0",
 		"chat": "^4.33.0",
-		"ai": "^7.0.22",
 		"eve": "^0.22.5",
 		"zod": "4.4.3"
 	},
